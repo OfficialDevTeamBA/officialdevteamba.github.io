@@ -8,6 +8,8 @@ body {
     margin: 0;
     padding: 20px;
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background-image: url('/publics/background.jpg');
     background-size: cover;
     background-position: center;
@@ -48,8 +50,10 @@ h1 {
     align-items: flex-start;
     gap: 2rem;
     width: 100%;
-    /* 아래 고정된 푸터가 마지막 줄을 가리지 않게 여유를 둬요. */
-    padding: 2rem 2rem 4rem;
+    /* 한 줄에 3개까지만: 앱 240px × 3 + 간격 2rem × 2 + 좌우 여백 2rem × 2 */
+    max-width: calc(720px + 8rem);
+    margin: 0 auto;
+    padding: 2rem;
 }
 
 .app-icons {
@@ -105,10 +109,9 @@ h1 {
     justify-content: center;
     gap: 0.75rem;
     font-size: 0.8rem;
-    position: fixed;
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);    
+    /* 내용이 짧으면 화면 맨 아래, 길면 앱 목록 다음에 와요. 화면에 고정하면 앱 이름과 겹쳐요. */
+    position: relative;
+    margin-top: auto;
     z-index: 2;
     color: white;
     font-family: 'Montserrat', sans-serif;
