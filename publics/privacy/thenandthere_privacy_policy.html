@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -26,9 +26,21 @@
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="theme-color" content="#ffffff">
 
+    <style>
+        .lang { position: fixed; top: 16px; right: 16px; display: flex; padding: 3px; border-radius: 999px;
+                background: #2a2a2a; font-family: 'Montserrat', sans-serif; font-size: 0.85rem; font-weight: 600; }
+        .lang a { padding: 8px 14px; border-radius: 999px; color: #fff; text-decoration: none; }
+        .lang a[aria-current] { background: #fff; color: #000; }
+    </style>
+
 </head>
 
 <body>
+
+    <nav class="lang" aria-label="Language">
+        <a href="/publics/privacy/thenandthere_privacy_policy_ko.html" lang="ko">한국어</a>
+        <a href="/publics/privacy/thenandthere_privacy_policy.html" lang="en" aria-current="page">English</a>
+    </nav>
 
     <div class="col-12 flex vt vt-center mt-2 mb-2">
         <div class="col-11 flex left mt-2 mb-2">
@@ -39,7 +51,7 @@
                 then&amp;there - Privacy Policy
             </span>
             <span class="p-content-en">
-                Last Modified: December 23, 2026
+                Last Modified: December 28, 2026
             </span>
         </div>
         <div class="col-11">
@@ -50,50 +62,56 @@
                     share and protect information in relation to our iOS application, "then&amp;there" (the "Service").
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-1">
                 <span class="h1-title-en mb-1">
                     1. Information We Collect
                 </span>
                 <span class="p-content-en">
                     We do not collect, store, or transmit any personal information or usage data to
                     our servers. then&amp;there has no accounts and no server of its own.<br>
-                    Your photos are processed on your device. The information described in Section 2
+                    Your photos and videos are processed on your device. The information described in Section 2
                     is used only on your device to provide the features of the app.
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-2">
                 <span class="h1-title-en mb-1">
                     2. Permissions and On-Device Data
                 </span>
                 <span class="p-content-en">
                     The app asks for the following permissions. You can change them at any time in
                     the iOS Settings app.<br>
-                    - Camera: to show the filtered preview and take photos. If you turn on Portrait,
-                    depth information is saved inside the photo so that it can be edited later. Live
-                    Photos taken with the app do not record sound.<br>
-                    - Location (While Using the App, optional): to write the place where a photo was
-                    taken into that photo. Location is used only while the camera screen is open.
-                    You can take photos without allowing it.<br>
-                    - Photos (add): to save your photos to your photo library.<br>
+                    - Camera: to show the filtered preview and take photos and videos. Portrait mode
+                    also uses depth information to blur the background. The original photo and its
+                    depth information are saved with the edited photo so that you can change it or go
+                    back to the original later. Live Photos taken with the app do not record sound.<br>
+                    - Microphone (optional): to record sound with your videos. The app asks when you
+                    first switch to video, and uses the microphone only for video. You can record
+                    videos without sound if you do not allow it.<br>
+                    - Location (While Using the App, optional): to write the place where a photo or
+                    video was taken into that file. Location is used only while the camera screen is
+                    open. You can take photos and videos without allowing it.<br>
+                    - Photos (add): to save your photos and videos to your photo library.<br>
                     - Photos (read, optional): to keep the original location and camera information
-                    when you apply a filter to a photo you choose. You can apply filters without
-                    allowing it.<br>
+                    when you apply a filter to a photo or video you choose, and to open photos you
+                    edited in the app where you left off. You can apply filters without allowing it.<br>
                     Your settings, such as favorite filters, filter strength, and camera options,
-                    are stored on your device.
+                    are stored on your device. The app also counts, only on your device, how often it
+                    is opened and how often you save, and notes whether it closed unexpectedly. This is
+                    used only to choose when to ask for an App Store rating.
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-3">
                 <span class="h1-title-en mb-1">
-                    3. Location in Saved Photos
+                    3. Location in Saved Photos and Videos
                 </span>
                 <span class="p-content-en">
-                    If you allow location access, or if the photo you choose already contains a
-                    location, the saved photo includes that location. Anyone you share the photo
-                    with may be able to see it. You can remove the location in the Photos app or
+                    If you allow location access, or if the photo or video you choose already contains
+                    a location, the saved file may include that location. Anyone you share it with may
+                    be able to see it. You can remove the location in the Photos app or
                     turn it off when you share.
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-4">
                 <span class="h1-title-en mb-1">
                     4. How We Share Information
                 </span>
@@ -102,31 +120,32 @@
                     collect any user data, there is no information to share with third parties.
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-5">
                 <span class="h1-title-en mb-1">
                     5. Third-Party Services
                 </span>
                 <span class="p-content-en">
                     then&amp;there does not use third-party analytics tools, advertising networks,
                     or tracking.<br>
-                    If you use iCloud Photos, Apple may sync your photos or download an original
-                    photo you choose. If you agree to share analytics with app developers in the iOS
+                    If you use iCloud Photos, Apple may sync your photos and videos or download
+                    an original you choose. If you agree to share analytics with app developers in the iOS
                     settings, Apple may provide us with crash and usage reports that do not identify
-                    you. Both are handled under Apple's Privacy Policy
+                    you. The rating request is shown by Apple, and any rating or review you leave is sent
+                    to Apple, not collected by the app. These are handled under Apple's Privacy Policy
                     (https://www.apple.com/legal/privacy/).
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-6">
                 <span class="h1-title-en mb-1">
                     6. Data Retention and Deletion
                 </span>
                 <span class="p-content-en">
                     We hold no data about you, so there is nothing for us to delete. Deleting the
-                    app removes its settings from your device. Photos you saved stay in your photo
+                    app removes its settings from your device. Photos and videos you saved stay in your photo
                     library until you delete them.
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-7">
                 <span class="h1-title-en mb-1">
                     7. Children’s Privacy
                 </span>
@@ -135,7 +154,7 @@
                     does not collect data from any user, this applies to children as well.
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-8">
                 <span class="h1-title-en mb-1">
                     8. Changes to This Privacy Policy
                 </span>
@@ -145,7 +164,7 @@
                     handles data differently, we will revise this page to reflect it.
                 </span>
             </div>
-            <div class="flex vt mb-2">
+            <div class="flex vt mb-2" id="section-9">
                 <span class="h1-title-en mb-1">
                     9. Contact Us
                 </span>
@@ -157,6 +176,16 @@
             </div>
         </div>
     </div>
+
+    <script>
+        // 언어를 바꿔도 읽던 항목이 이어서 보이게, 지금 화면 맨 위의 항목 번호를 주소에 붙여요.
+        document.querySelector('.lang a:not([aria-current])').addEventListener('click', function () {
+            var top = Array.from(document.querySelectorAll('[id^="section-"]')).filter(function (section) {
+                return section.getBoundingClientRect().top < 80;
+            }).pop();
+            this.hash = top ? top.id : '';
+        });
+    </script>
 
 </body>
 
